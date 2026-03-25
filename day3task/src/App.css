@@ -1,0 +1,25 @@
+body{
+  background-color: black;
+  color: aliceblue;
+  padding-top: 100px;
+}
+.back{
+  padding: 10px;
+
+}
+.backside{
+  font-size: 28px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: space-around;
+}
+.back1{
+  padding: 10px;
+  margin: 10px;
+  color: aqua;
+}
+ul,li{
+  list-style: none;
+}

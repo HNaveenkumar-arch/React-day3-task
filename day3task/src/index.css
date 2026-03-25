@@ -1,0 +1,14 @@
+*{
+  padding: 0px;
+  margin: 0px;
+}
+.head1{
+  background-color: aquamarine;
+  color: blue;
+  text-align: center;
+  padding: 25px;
+  font-size: 30px;
+  position: fixed;
+  top: 0;
+  width: 100%;
+}
